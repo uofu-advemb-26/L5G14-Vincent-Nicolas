@@ -1,4 +1,4 @@
-set(TARGETS sleep task_delay timer)
+set(TARGETS sleep task_delay timer gpio_interrupt)
 
 foreach(TARGET IN LISTS TARGETS)
     add_executable(${TARGET}
