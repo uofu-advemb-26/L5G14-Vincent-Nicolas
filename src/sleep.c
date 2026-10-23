@@ -14,6 +14,10 @@ int main(void)
     while (true) {
         toggle = !toggle;
         gpio_put(OUT_PIN, toggle);
+        for (int x = 0; x < 10; x++)
+        {
+            __asm volatile("nop");
+        }
         sleep_ms(DELAY_MS);
     }
 }

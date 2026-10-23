@@ -9,6 +9,9 @@ bool timer_callback(__unused struct repeating_timer *t)
 {
     toggle = !toggle;
     gpio_put(OUT_PIN, toggle);
+    for(int x = 0; x < 10; x++) {
+        __asm volatile ("nop");
+    }
     return true;
 }
 
