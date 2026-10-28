@@ -21,7 +21,7 @@ void main_task(__unused void *params)
 
 void dummy_task(__unused void *params) {
     while(1) {
-        vTaskDelay(1);
+        vTaskDelay(1);      //commenting this out would've resulted in the expected timeshift
     }
 }
 
